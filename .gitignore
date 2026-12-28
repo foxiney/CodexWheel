@@ -1,0 +1,14 @@
+/dist/
+/obj/
+bin/
+.vs/
+*.user
+*.suo
+*.exe
+*.dll
+*.pdb
+*.log
+*.zip
+Thumbs.db
+Desktop.ini
+.DS_Store
